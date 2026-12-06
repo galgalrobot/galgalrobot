@@ -84,18 +84,25 @@
 
 ---
 
+### 📊 GitHub Stats
+
 <div align="center">
 
-<img src="assets/dino-era.svg" width="100%" alt="공룡시대 해변을 걷는 연도별 거북이와 바다의 물고기"/>
+<img src="profile/stats.svg" height="165" alt="GitHub 통계"/>
+<img src="https://streak-stats.demolab.com?user=galgalrobot&theme=github-dark-blue&hide_border=true&background=0D1117" height="165" alt="연속 기여 기록"/>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="profile-3d-contrib/profile-night-rainbow.svg"/>
-  <source media="(prefers-color-scheme: light)" srcset="profile-3d-contrib/profile-season.svg"/>
-  <img src="profile-3d-contrib/profile-night-rainbow.svg" width="100%" alt="최근 1년 3D 기여 그래프와 활동 유형, 언어 비율"/>
-</picture>
+<img src="profile/top-langs.svg" height="165" alt="가장 많이 쓴 언어"/>
+
+</div>
+
+---
+
+<div align="center">
 
 <a href="https://galgalrobot.github.io"><img src="https://img.shields.io/badge/Portfolio-galgalrobot.github.io-181717?style=flat-square&logo=github&logoColor=white"/></a>
 <img src="https://komarev.com/ghpvc/?username=galgalrobot&style=flat-square&color=2c5364&label=Profile+Views"/>
+
+<img src="assets/dino-era.svg" width="100%" alt="공룡시대 해변을 걷는 연도별 거북이와 바다의 물고기"/>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=100&section=footer" width="100%"/>
 
