@@ -18,8 +18,8 @@
 | 🟣 **[PurpleBPF](https://github.com/purpleBPF/purplebpf)** | 공격을 스스로 생성·실행하고 Tetragon 탐지 결과를 측정해, 놓친 지점을 다음 공격 목표로 되먹이는 컨테이너 런타임 탐지 커버리지 루프 | Python · eBPF · Tetragon |
 | 🪴 **[Leafy](https://github.com/Project-Leafy/api-server)** | 반려식물 웹 애플리케이션 ([backend](https://github.com/Project-Leafy/api-server) · [frontend](https://github.com/Project-Leafy/frontend)) | Spring Boot · JPA · PostgreSQL · Docker |
 | 🚶 **[KU Smart Walking Tour](https://github.com/KU-smartwalkingtour/serverless-api)** | AWS 서버리스 기반 산책 코스 서비스 백엔드 | SST v3 · Lambda · API Gateway · DynamoDB · Cognito |
-| 🪞 **[ZETA MIRROR](https://github.com/zeta-mirror/chrome-extension)** | 채팅으로 플레이 성향(ZBTI)을 찾고 나를 닮은 아바타와 대화하는 크롬 확장 ([설계 문서](https://github.com/zeta-mirror/docs)) | TypeScript · Chrome Extension |
-| 🅱️ **[BOAZ Website](https://github.com/BOAZ-website/backend)** | 빅데이터 동아리 BOAZ 공식 홈페이지 백엔드와 [인프라](https://github.com/BOAZ-website/product-infra) | Spring Boot · Terraform |
+| ⛏️ **Minegram** | 마인크래프트 이용자를 위한 커뮤니티 서비스. 게시판, 캐릭터 꾸미기·마이홈, DM을 한 흐름으로 연결 (private repo) | Spring Boot · Spring Modulith · PostgreSQL · React · TypeScript · Three.js |
+| 🐘 **[BOAZ Website](https://github.com/BOAZ-website/backend)** | 빅데이터 동아리 BOAZ 공식 홈페이지 백엔드와 [인프라](https://github.com/BOAZ-website/product-infra) | Spring Boot · Terraform |
 | 🧺 **[Laundry Manager](https://github.com/pirogramming/Laundry-Manager)** | 세탁이 낯선 20대를 위한 생활형 세탁 정보 추천 플랫폼 (피로그래밍) | JavaScript |
 
 ---
@@ -51,6 +51,7 @@
 
 **Frontend**
 <br/>
+<img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black"/>
 <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white"/>
 <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black"/>
 
