@@ -82,7 +82,7 @@
 | `2026.07~` | 🐘 **BOAZ 홈페이지 백엔드팀** | Spring Boot 리크루팅 API(모집 공고 · 지원서 · 서류 평가), 핫픽스 · 권한 기반 인가 · [bigdataboaz.com](https://bigdataboaz.com) |
 | `2026~` | 🐘 **BOAZ** 엔지니어링 부문 | Kubernetes · Kafka · Spark · Airflow 학습, [Blind 75 스터디](https://github.com/blind75-study-boaz-26/problem-solving) |
 | `2025` | 🛡️ **SeSAC** 클라우드 · 보안 캠프 | 4개월 과정 · 3-Tier 인프라, Splunk, kubeadm K8s · Calico CNI · [SK쉴더스 모듈 프로젝트](https://github.com/SK-PJT2/website) |
-| `2025` | 🍕 **피로그래밍 23기** | 웹 개발 동아리 · 최종 프로젝트 [Laundry Manager](https://github.com/pirogramming/Laundry-Manager) |
+| `2025` | 🍀 **피로그래밍 23기** | 웹 개발 동아리 · 최종 프로젝트 [Laundry Manager](https://github.com/pirogramming/Laundry-Manager) |
 | `2024~` | 🎓 **건국대 컴퓨터공학부** | 컴퓨터 구조 · 네트워크 · DB · SW 아키텍처 · 분산시스템 · 머신러닝 |
 
 ---
