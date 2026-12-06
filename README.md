@@ -32,10 +32,10 @@
 <a href="https://www.credly.com/org/amazon-web-services/badge/aws-certified-cloud-practitioner"><img src="https://images.credly.com/size/340x340/images/00634f82-b07f-4bbd-a6bb-53de397fc3a6/image.png" width="110" alt="AWS Certified Cloud Practitioner"/></a>
 </p>
 <p>
-<a href="https://www.q-net.or.kr/crf005.do?id=crf00505&amp;jmCd=2290"><img src="assets/badges/info-processing.svg" width="110" alt="정보처리산업기사"/></a>
-<a href="https://www.ihd.or.kr/introducesubject1.do"><img src="assets/badges/linux-master.svg" width="110" alt="리눅스마스터 2급"/></a>
-<a href="https://www.icqa.or.kr/cn/page/network"><img src="assets/badges/network-admin.svg" width="110" alt="네트워크관리사 2급"/></a>
-<a href="https://www.dataq.or.kr/www/sub/a_06.do"><img src="assets/badges/adsp.svg" width="110" alt="ADsP 데이터분석 준전문가"/></a>
+<a href="https://www.q-net.or.kr/crf005.do?id=crf00505&amp;jmCd=2290"><img src="assets/badges/info-processing.svg" width="200" alt="정보처리산업기사"/></a>
+<a href="https://www.ihd.or.kr/introducesubject1.do"><img src="assets/badges/linux-master.svg" width="200" alt="리눅스마스터 2급"/></a>
+<a href="https://www.icqa.or.kr/cn/page/network"><img src="assets/badges/network-admin.svg" width="200" alt="네트워크관리사 2급"/></a>
+<a href="https://www.dataq.or.kr/www/sub/a_06.do"><img src="assets/badges/adsp.svg" width="200" alt="ADsP 데이터분석 준전문가"/></a>
 </p>
 
 ---
