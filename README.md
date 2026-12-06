@@ -2,7 +2,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=180&section=header&text=Kwon%20Junhui&fontSize=44&fontColor=ffffff&fontAlignY=36&desc=Backend%20%C2%B7%20Cloud%20Infra%20%C2%B7%20Observability%20%C2%B7%20Security&descAlignY=58&descSize=16" width="100%"/>
 
-**건국대학교 컴퓨터공학과** · Seoul, Korea
+**건국대학교 컴퓨터공학부** · Seoul, Korea
 
 서비스를 만들고, 배포하고, 운영 중에 무슨 일이 일어나는지 **관측하는 것**까지 관심이 있습니다.
 
