@@ -85,7 +85,11 @@
 | `2025` | 🍕 **피로그래밍 23기** | 웹 개발 동아리 · 최종 프로젝트 [Laundry Manager](https://github.com/pirogramming/Laundry-Manager) |
 | `2024~` | 🎓 **건국대 컴퓨터공학부** | 컴퓨터 구조 · 네트워크 · DB · SW 아키텍처 · 분산시스템 · 머신러닝 |
 
-📝 **[galgalrobot의 공룡시대](https://galgalrobot.github.io/playground/)** · 공부 기록 블로그 — 클라우드·네트워크·코딩테스트·Spring Boot·프론트엔드 퀘스트를 중생대 바다 픽셀아트 위에 기록 ([playground](https://github.com/galgalrobot/playground))
+### 📝 Blog
+
+| 블로그 | 내용 | 링크 |
+|---|---|:---:|
+| 🦕 **galgalrobot의 공룡시대** | 공부 기록 블로그 · 클라우드 · 네트워크 · 코딩테스트 · Spring Boot · 프론트엔드 퀘스트를 중생대 바다 픽셀아트 위에 기록 | [블로그](https://galgalrobot.github.io/playground/) · [소스](https://github.com/galgalrobot/playground) |
 
 ---
 
