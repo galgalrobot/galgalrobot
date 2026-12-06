@@ -85,6 +85,8 @@
 | `2025` | 🍕 **피로그래밍 23기** | 웹 개발 동아리 · 최종 프로젝트 [Laundry Manager](https://github.com/pirogramming/Laundry-Manager) |
 | `2024~` | 🎓 **건국대 컴퓨터공학부** | 컴퓨터 구조 · 네트워크 · DB · SW 아키텍처 · 분산시스템 · 머신러닝 |
 
+---
+
 ### 📝 Blog
 
 | 블로그 | 내용 | 링크 |
