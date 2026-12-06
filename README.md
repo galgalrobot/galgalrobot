@@ -14,13 +14,29 @@
 
 | Project | 한 줄 소개 | Stack |
 |---|---|---|
-| 🌿 **[Leafy AIOps](https://github.com/Leafy-AIOps/graduation-project)** | 졸업 프로젝트. 웹 서비스의 로그·메트릭·네트워크를 모아 로컬 LLM으로 장애 원인(RCA)을 분석하고, 정책·승인 기반으로 조치하는 AIOps 시스템 | Python · FastAPI · Loki · Prometheus · Grafana · Zeek · Ollama |
+| 🌿 **[Leafy AIOps](https://github.com/Leafy-AIOps/graduation-project)** | 졸업 프로젝트. 웹 서비스의 로그·메트릭·네트워크를 모아 로컬 LLM으로 장애 원인(RCA)을 분석하고, HITL(Human-in-the-Loop) 승인을 거쳐 조치하는 AIOps 시스템 | Python · FastAPI · Loki · Prometheus · Grafana · Zeek · Ollama |
 | 🟣 **[PurpleBPF](https://github.com/purpleBPF/purplebpf)** | 공격을 스스로 생성·실행하고 Tetragon 탐지 결과를 측정해, 놓친 지점을 다음 공격 목표로 되먹이는 컨테이너 런타임 탐지 커버리지 루프 | Python · eBPF · Tetragon |
 | 🪴 **[Leafy](https://github.com/Project-Leafy/api-server)** | 반려식물 웹 애플리케이션 ([backend](https://github.com/Project-Leafy/api-server) · [frontend](https://github.com/Project-Leafy/frontend)) | Spring Boot · JPA · PostgreSQL · Docker |
 | 🚶 **[KU Smart Walking Tour](https://github.com/KU-smartwalkingtour/serverless-api)** | AWS 서버리스 기반 산책 코스 서비스 백엔드 | SST v3 · Lambda · API Gateway · DynamoDB · Cognito |
 | ⛏️ **[Minegram](https://github.com/minegram-jjeuni)** | 마인크래프트 이용자를 위한 커뮤니티 서비스. 게시판, 캐릭터 꾸미기·마이홈, DM을 한 흐름으로 연결 (private repo) | Spring Boot · Spring Modulith · PostgreSQL · React · TypeScript · Three.js |
 | 🐘 **[BOAZ Website](https://github.com/BOAZ-website/backend)** | 빅데이터 동아리 BOAZ 공식 홈페이지 백엔드와 [인프라](https://github.com/BOAZ-website/product-infra) | Spring Boot · Terraform |
 | 🧺 **[Laundry Manager](https://github.com/pirogramming/Laundry-Manager)** | 세탁이 낯선 20대를 위한 생활형 세탁 정보 추천 플랫폼 (피로그래밍) | JavaScript |
+
+---
+
+### 🎖 Certifications
+
+<p>
+<img src="https://images.credly.com/size/340x340/images/0e284c3f-5164-4b21-8660-0d84737941bc/image.png" width="110" alt="AWS Certified Solutions Architect – Associate"/>
+<img src="https://images.credly.com/size/340x340/images/4d4693bb-530e-4bca-9327-de07f3aa2348/image.png" width="110" alt="AWS Certified AI Practitioner"/>
+<img src="https://images.credly.com/size/340x340/images/00634f82-b07f-4bbd-a6bb-53de397fc3a6/image.png" width="110" alt="AWS Certified Cloud Practitioner"/>
+</p>
+<p>
+<img src="assets/badges/info-processing.svg" width="110" alt="정보처리산업기사"/>
+<img src="assets/badges/linux-master.svg" width="110" alt="리눅스마스터 2급"/>
+<img src="assets/badges/network-admin.svg" width="110" alt="네트워크관리사 2급"/>
+<img src="assets/badges/adsp.svg" width="110" alt="ADsP 데이터분석 준전문가"/>
+</p>
 
 ---
 
