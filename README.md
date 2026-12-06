@@ -1,0 +1,74 @@
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=180&section=header&text=Kwon%20Junhui&fontSize=44&fontColor=ffffff&fontAlignY=36&desc=Backend%20%C2%B7%20Cloud%20Infra%20%C2%B7%20Observability%20%C2%B7%20Security&descAlignY=58&descSize=16" width="100%"/>
+
+**건국대학교 컴퓨터공학과** · Seoul, Korea
+
+서비스를 만들고, 배포하고, 운영 중에 무슨 일이 일어나는지 **관측하는 것**까지 관심이 있습니다.
+
+</div>
+
+---
+
+### 🔭 Featured Projects
+
+| Project | 한 줄 소개 | Stack |
+|---|---|---|
+| 🌿 **[Leafy AIOps](https://github.com/Leafy-AIOps/graduation-project)** | 졸업 프로젝트. 웹 서비스의 로그·메트릭·네트워크를 모아 로컬 LLM으로 장애 원인(RCA)을 분석하고, 정책·승인 기반으로 조치하는 AIOps 시스템 | Python · FastAPI · Loki · Prometheus · Grafana · Zeek · Ollama |
+| 🟣 **[PurpleBPF](https://github.com/purpleBPF/purplebpf)** | 공격을 스스로 생성·실행하고 Tetragon 탐지 결과를 측정해, 놓친 지점을 다음 공격 목표로 되먹이는 컨테이너 런타임 탐지 커버리지 루프 | Python · eBPF · Tetragon |
+| 🪴 **[Leafy](https://github.com/Project-Leafy/api-server)** | 반려식물 웹 애플리케이션 ([backend](https://github.com/Project-Leafy/api-server) · [frontend](https://github.com/Project-Leafy/frontend)) | Spring Boot · JPA · PostgreSQL · Docker |
+| 🚶 **[KU Smart Walking Tour](https://github.com/KU-smartwalkingtour/serverless-api)** | AWS 서버리스 기반 산책 코스 서비스 백엔드 | SST v3 · Lambda · API Gateway · DynamoDB · Cognito |
+| 🪞 **[ZETA MIRROR](https://github.com/zeta-mirror/chrome-extension)** | 채팅으로 플레이 성향(ZBTI)을 찾고 나를 닮은 아바타와 대화하는 크롬 확장 ([설계 문서](https://github.com/zeta-mirror/docs)) | TypeScript · Chrome Extension |
+| 🅱️ **[BOAZ Website](https://github.com/BOAZ-website/backend)** | 빅데이터 동아리 BOAZ 공식 홈페이지 백엔드와 [인프라](https://github.com/BOAZ-website/product-infra) | Spring Boot · Terraform |
+| 🧺 **[Laundry Manager](https://github.com/pirogramming/Laundry-Manager)** | 세탁이 낯선 20대를 위한 생활형 세탁 정보 추천 플랫폼 (피로그래밍) | JavaScript |
+
+---
+
+### 🛠 Tech Stack
+
+**Backend**
+<br/>
+<img src="https://img.shields.io/badge/Java-007396?style=flat-square&logo=openjdk&logoColor=white"/>
+<img src="https://img.shields.io/badge/Spring%20Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white"/>
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
+<img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white"/>
+<img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white"/>
+
+**Cloud & Infra**
+<br/>
+<img src="https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white"/>
+<img src="https://img.shields.io/badge/Terraform-844FBA?style=flat-square&logo=terraform&logoColor=white"/>
+<img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white"/>
+<img src="https://img.shields.io/badge/SST-E27152?style=flat-square&logo=sst&logoColor=white"/>
+
+**Observability & Security**
+<br/>
+<img src="https://img.shields.io/badge/Prometheus-E6522C?style=flat-square&logo=prometheus&logoColor=white"/>
+<img src="https://img.shields.io/badge/Grafana-F46800?style=flat-square&logo=grafana&logoColor=white"/>
+<img src="https://img.shields.io/badge/Loki-F2CC0C?style=flat-square&logo=grafana&logoColor=black"/>
+<img src="https://img.shields.io/badge/eBPF-FF6600?style=flat-square&logo=linux&logoColor=white"/>
+<img src="https://img.shields.io/badge/Ollama-000000?style=flat-square&logo=ollama&logoColor=white"/>
+
+**Frontend**
+<br/>
+<img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white"/>
+<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black"/>
+
+---
+
+### 🌱 Activities
+
+- **BOAZ** · 빅데이터 동아리 — 공식 홈페이지 백엔드·인프라, [Blind 75 코딩테스트 스터디](https://github.com/blind75-study-boaz-26/problem-solving)
+- **피로그래밍 23기** · 웹 개발 동아리
+- **SeSAC 성동 3기** · SK쉴더스 모듈 프로젝트 ([중고 거래 웹사이트](https://github.com/SK-PJT2/website))
+
+---
+
+<div align="center">
+
+<a href="https://galgalrobot.github.io"><img src="https://img.shields.io/badge/Portfolio-galgalrobot.github.io-181717?style=flat-square&logo=github&logoColor=white"/></a>
+<img src="https://komarev.com/ghpvc/?username=galgalrobot&style=flat-square&color=2c5364&label=Profile+Views"/>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=100&section=footer" width="100%"/>
+
+</div>
