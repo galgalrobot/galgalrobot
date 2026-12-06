@@ -24,7 +24,7 @@ jobs:
         uses: stats-organization/github-readme-stats-action@v2.1.1
         with:
           card: top-langs
-          options: username=${{ github.repository_owner }}&layout=compact&langs_count=8&theme=github_dark&hide_border=true&bg_color=0D1117&title_color=58A6FF&text_color=C9D1D9&custom_title=Most Used Languages
+          options: username=${{ github.repository_owner }}&layout=compact&langs_count=8&hide=html,css&theme=github_dark&hide_border=true&bg_color=0D1117&title_color=58A6FF&text_color=C9D1D9&custom_title=Most Used Languages
           path: profile/top-langs.svg
           token: ${{ secrets.CONTRIBUTIONS_TOKEN || secrets.GITHUB_TOKEN }}
       - name: Commit if changed
