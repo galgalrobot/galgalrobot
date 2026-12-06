@@ -85,6 +85,12 @@
 
 <img src="assets/dino-era.svg" width="100%" alt="공룡시대 해변을 걷는 연도별 거북이와 바다의 물고기"/>
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="profile-3d-contrib/profile-night-rainbow.svg"/>
+  <source media="(prefers-color-scheme: light)" srcset="profile-3d-contrib/profile-season.svg"/>
+  <img src="profile-3d-contrib/profile-night-rainbow.svg" width="100%" alt="최근 1년 3D 기여 그래프와 활동 유형, 언어 비율"/>
+</picture>
+
 <a href="https://galgalrobot.github.io"><img src="https://img.shields.io/badge/Portfolio-galgalrobot.github.io-181717?style=flat-square&logo=github&logoColor=white"/></a>
 <img src="https://komarev.com/ghpvc/?username=galgalrobot&style=flat-square&color=2c5364&label=Profile+Views"/>
 

@@ -1,0 +1,28 @@
+name: Update 3D contribution profile
+
+on:
+  schedule:
+    - cron: "0 16 * * *" # 매일 01:00 KST (공룡시대 워크플로 1시간 뒤)
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - uses: yoshi389111/github-profile-3d-contrib@v0.9.3
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          USERNAME: ${{ github.repository_owner }}
+      - name: Commit if changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
+          git add profile-3d-contrib
+          if git commit -m "3D 기여 그래프 갱신"; then
+            git pull --rebase
+            git push
+          fi
