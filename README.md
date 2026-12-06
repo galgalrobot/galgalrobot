@@ -77,8 +77,23 @@
 
 ### 🧭 Experience
 
-| 기간 | 활동 | 내용 |
-|---|---|---|
+**🐘 BOAZ 빅데이터 연합동아리** · 엔지니어링 부문 &nbsp;`2026 –`
+- **공식 홈페이지 백엔드팀** `2026.07 –` · Spring Boot 리크루팅 API(모집 공고 · 지원서 · 서류 평가) 개발 · [bigdataboaz.com](https://bigdataboaz.com)
+- 리크루팅 기간 핫픽스와 권한 기반 인가 담당
+- Kubernetes · Kafka · Spark · Airflow 학습, [Blind 75 코딩테스트 스터디](https://github.com/blind75-study-boaz-26/problem-solving)
+
+**🛡️ SeSAC AI 클라우드 & 보안 전문가 양성캠프** · 성동 3기 &nbsp;`2025 · 4개월`
+- Ubuntu 3-Tier 인프라 구축, Splunk
+- kubeadm으로 Kubernetes 클러스터 구성, Calico CNI 트러블슈팅
+- SK쉴더스 모듈 프로젝트 · [중고 거래 웹사이트](https://github.com/SK-PJT2/website)
+
+**🍕 피로그래밍 23기** · 웹 개발 동아리 &nbsp;`2025`
+- 웹 개발 교육 과정, 최종 프로젝트 [Laundry Manager](https://github.com/pirogramming/Laundry-Manager) · 세탁 정보 추천 플랫폼
+
+**🎓 건국대학교 컴퓨터공학부** &nbsp;`2024 –`
+- 컴퓨터 구조 · 네트워크 · 데이터베이스 · 소프트웨어 아키텍처 · 차세대분산시스템 · 머신러닝
+
+---|---|---|
 | 2026.07 – | 🐘 **BOAZ 공식 홈페이지 백엔드팀** | Spring Boot 리크루팅 API(모집 공고·지원서·서류 평가) 개발, 리크루팅 기간 핫픽스와 권한 기반 인가 담당 · [bigdataboaz.com](https://bigdataboaz.com) |
 | 2026 – | 🐘 **BOAZ 빅데이터 연합동아리** · 엔지니어링 부문 | Kubernetes · Kafka · Spark · Airflow 학습, [Blind 75 코딩테스트 스터디](https://github.com/blind75-study-boaz-26/problem-solving) |
 | 2025 | 🛡️ **SeSAC AI 클라우드 & 보안 전문가 양성캠프** · 성동 3기 | 4개월 과정. Ubuntu 3-Tier 인프라 구축, Splunk, kubeadm Kubernetes 클러스터와 Calico CNI 트러블슈팅 · SK쉴더스 모듈 프로젝트 [중고 거래 웹사이트](https://github.com/SK-PJT2/website) |
