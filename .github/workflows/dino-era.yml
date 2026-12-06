@@ -18,7 +18,8 @@ jobs:
           python-version: "3.12"
       - name: Generate SVG
         env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          # CONTRIBUTIONS_TOKEN(개인 토큰)이 있으면 비공개 기여까지 집계, 없으면 공개 기여만 집계
+          GITHUB_TOKEN: ${{ secrets.CONTRIBUTIONS_TOKEN || secrets.GITHUB_TOKEN }}
         run: python3 scripts/generate_dino_era.py ${{ github.repository_owner }}
       - name: Commit if changed
         run: |
