@@ -75,12 +75,17 @@
 
 ---
 
-### 🌱 Activities
+### 🧭 Experience
 
-- **BOAZ** · 빅데이터 동아리 — 공식 홈페이지 백엔드·인프라, [Blind 75 코딩테스트 스터디](https://github.com/blind75-study-boaz-26/problem-solving)
-- **피로그래밍 23기** · 웹 개발 동아리
-- **SeSAC 성동 3기** · SK쉴더스 모듈 프로젝트 ([중고 거래 웹사이트](https://github.com/SK-PJT2/website))
-- **[galgalrobot의 공룡시대](https://galgalrobot.github.io/playground/)** · 공부 기록 블로그 — 클라우드·네트워크·코딩테스트·Spring Boot·프론트엔드 퀘스트를 중생대 바다 픽셀아트 위에 기록 ([playground](https://github.com/galgalrobot/playground))
+| 기간 | 활동 | 내용 |
+|---|---|---|
+| 2026.07 – | 🐘 **BOAZ 공식 홈페이지 백엔드팀** | Spring Boot 리크루팅 API(모집 공고·지원서·서류 평가) 개발, 리크루팅 기간 핫픽스와 권한 기반 인가 담당 · [bigdataboaz.com](https://bigdataboaz.com) |
+| 2026 – | 🐘 **BOAZ 빅데이터 연합동아리** · 엔지니어링 부문 | Kubernetes · Kafka · Spark · Airflow 학습, [Blind 75 코딩테스트 스터디](https://github.com/blind75-study-boaz-26/problem-solving) |
+| 2025 | 🛡️ **SeSAC AI 클라우드 & 보안 전문가 양성캠프** · 성동 3기 | 4개월 과정. Ubuntu 3-Tier 인프라 구축, Splunk, kubeadm Kubernetes 클러스터와 Calico CNI 트러블슈팅 · SK쉴더스 모듈 프로젝트 [중고 거래 웹사이트](https://github.com/SK-PJT2/website) |
+| 2025 | 🍕 **피로그래밍 23기** · 웹 개발 동아리 | 웹 개발 교육 과정, 최종 프로젝트 [Laundry Manager](https://github.com/pirogramming/Laundry-Manager) |
+| 2024 – | 🎓 **건국대학교 컴퓨터공학부** | 컴퓨터 구조 · 네트워크 · 데이터베이스 · 소프트웨어 아키텍처 · 차세대분산시스템 · 머신러닝 |
+
+📝 **[galgalrobot의 공룡시대](https://galgalrobot.github.io/playground/)** · 공부 기록 블로그 — 클라우드·네트워크·코딩테스트·Spring Boot·프론트엔드 퀘스트를 중생대 바다 픽셀아트 위에 기록 ([playground](https://github.com/galgalrobot/playground))
 
 ---
 
