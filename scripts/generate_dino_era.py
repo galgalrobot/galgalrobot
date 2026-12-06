@@ -340,9 +340,14 @@ def build(years):
     lanes = [6, 16, 10, 18, 4, 12]
     for i, (year, count) in enumerate(active):
         lvl = max(1, count // 20)
-        x1, x2 = rng.randrange(0, 260), rng.randrange(420, W - tw)
-        p.append(walker(f"t{i}", turtle_svg(4), tw, th, x1, x2, HORIZON + lanes[i], rng.randrange(28, 45),
-                        -rng.randrange(0, 20), label=f"'{year % 100:02d} LV{lvl}", flip_start=i % 2 == 1))
+        # each turtle gets its own horizontal zone so labels never collide
+        zone = W / len(active)
+        x1 = int(zone * i + 8)
+        x2 = int(zone * (i + 1) - tw - 8)
+        if x2 <= x1:
+            x2 = x1 + 1
+        p.append(walker(f"t{i}", turtle_svg(4), tw, th, x1, x2, HORIZON + lanes[i], 16 + i * 3,
+                        -i * 4, label=f"'{year % 100:02d} LV{lvl}", flip_start=i % 2 == 1))
 
     # text
     p.append(text(USER, 24, 22, 5, "#2b1d14", "#fff3d6"))

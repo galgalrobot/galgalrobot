@@ -6,8 +6,6 @@
 
 서비스를 만들고, 배포하고, 운영 중에 무슨 일이 일어나는지 **관측하는 것**까지 관심이 있습니다.
 
-<img src="assets/dino-era.svg" width="100%" alt="공룡시대 해변을 걷는 연도별 거북이와 바다의 물고기"/>
-
 </div>
 
 ---
@@ -84,6 +82,8 @@
 ---
 
 <div align="center">
+
+<img src="assets/dino-era.svg" width="100%" alt="공룡시대 해변을 걷는 연도별 거북이와 바다의 물고기"/>
 
 <a href="https://galgalrobot.github.io"><img src="https://img.shields.io/badge/Portfolio-galgalrobot.github.io-181717?style=flat-square&logo=github&logoColor=white"/></a>
 <img src="https://komarev.com/ghpvc/?username=galgalrobot&style=flat-square&color=2c5364&label=Profile+Views"/>
