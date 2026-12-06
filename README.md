@@ -6,6 +6,8 @@
 
 서비스를 만들고, 배포하고, 운영 중에 무슨 일이 일어나는지 **관측하는 것**까지 관심이 있습니다.
 
+<a href="https://galgalrobot.github.io/playground/"><img src="https://img.shields.io/badge/Blog-galgalrobot%EC%9D%98%20%EA%B3%B5%EB%A3%A1%EC%8B%9C%EB%8C%80-0b2232?style=flat-square&logo=githubpages&logoColor=white" alt="Blog: galgalrobot의 공룡시대"/></a>
+
 </div>
 
 ---
@@ -78,6 +80,7 @@
 - **BOAZ** · 빅데이터 동아리 — 공식 홈페이지 백엔드·인프라, [Blind 75 코딩테스트 스터디](https://github.com/blind75-study-boaz-26/problem-solving)
 - **피로그래밍 23기** · 웹 개발 동아리
 - **SeSAC 성동 3기** · SK쉴더스 모듈 프로젝트 ([중고 거래 웹사이트](https://github.com/SK-PJT2/website))
+- **[galgalrobot의 공룡시대](https://galgalrobot.github.io/playground/)** · 공부 기록 블로그 — 클라우드·네트워크·코딩테스트·Spring Boot·프론트엔드 퀘스트를 중생대 바다 픽셀아트 위에 기록 ([playground](https://github.com/galgalrobot/playground))
 
 ---
 
